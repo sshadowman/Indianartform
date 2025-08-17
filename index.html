@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Art History Map - Interactive Digital Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎨 Indian Art History Map</h1>
+                <p>Explore the geographic spread and influence of art styles across India</p>
+            </div>
+        </header>
+
+        <!-- Controls Panel -->
+        <div class="controls-panel">
+            <div class="filter-section">
+                <label for="style-filter">Filter by Art Style:</label>
+                <select id="style-filter">
+                    <option value="all">All Styles</option>
+                    <option value="ancient">Ancient & Classical</option>
+                    <option value="medieval">Medieval</option>
+                    <option value="mughal">Mughal</option>
+                    <option value="colonial">Colonial & Modern</option>
+                    <option value="contemporary">Contemporary</option>
+                </select>
+            </div>
+            <div class="search-section">
+                <input type="text" id="location-search" placeholder="Search locations...">
+                <button id="search-btn">Search</button>
+            </div>
+        </div>
+
+        <!-- Map Container -->
+        <div id="map"></div>
+
+        <!-- Info Panel -->
+        <div class="info-panel" id="info-panel">
+            <div class="info-header">
+                <h3>Location Information</h3>
+                <button class="close-btn" id="close-info">×</button>
+            </div>
+            <div class="info-content" id="info-content">
+                <p>Click on any marker to view detailed information about the location and its significance in Indian art history.</p>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="legend">
+            <h4>Map Legend</h4>
+            <div class="legend-item">
+                <span class="legend-marker ancient"></span>
+                <span>Ancient & Classical</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-marker medieval"></span>
+                <span>Medieval</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-marker mughal"></span>
+                <span>Mughal</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-marker colonial"></span>
+                <span>Colonial & Modern</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-marker contemporary"></span>
+                <span>Contemporary</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
